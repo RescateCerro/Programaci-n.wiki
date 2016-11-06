@@ -1,4 +1,12 @@
 # Acá se encontrarán las palabras claves del proyecto.
 
-### SMS: Aplicaciones comunes del SMS
+**SMS: Aplicaciones comunes del SMS**
 Debido a que los mensajes SMS son recibidos prácticamente de inmediato por el destinatario y son un medio de comunicación muy personal, muchos ya los están utilizando como el mejor medio para comunicarse con una comunidad para invitar a eventos, dar avisos, enviar alarmas, coordinar evacuaciones, confirmar transacciones bancarias, enviar confirmaciones de compra y muchas cosas más.
+
+**USSD(2G)**
+Diferencias respecto a SMS
+Los mensajes USSD tienen hasta 182 caracteres alfanuméricos de longitud. Aunque el mecanismo de funcionamiento es muy similar al del Servicio de mensajes cortos (SMS), los mensajes USSD crean una conexión en tiempo real durante una sesión USSD. La conexión permanece abierta, permitiendo un intercambio bidireccional de una secuencia de datos. Esto hace al USSD más sensible que los servicios que utilizan SMS 1 ya que no dispone de un Centro de Mensajes (SMSC) intermedio (es decir, que los mensajes enviados no disponen de capacidad Almacenamiento y reenvío, por lo que si no pueden ser entregados al instante, se descartan). Al saltarse este paso intermedio de almacenaje, los tiempos de respuesta interactiva de servicios basados en USSD son generalmente más rápidos que los utilizados para SMS, por lo que suele emplearse para servicios de telefonía en tiempo real, y servicios de mensajería instantánea.
+
+Usando una analogía con protocolos de comunicaciones en Internet, USSD sería como el protocolo telnet (para que exista la comunicación, emisor y destino han de estar conectados a la red al mismo tiempo), mientras que el SMS sería similar al correo electrónico (emisor y receptor usan un equipo intermedio que almacena los datos, de modo que no necesitan estar conectados a la red al mismo tiempo; en el caso del correo electrónico se trataría del servidor de correo, mientras que en el del SMS se trata del SMSC).
+
+Tras introducir el código USSD en el terminal GSM, la respuesta del servicio suele llegar en pocos segundos. Muchos operadores filtran de forma automática los mensajes, seleccionando si se transmiten mediante SMS o USSD según el número de destino, de forma que el uso de uno u otro método es transparente para el usuario.
